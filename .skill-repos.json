@@ -1,0 +1,4 @@
+{
+  "releaseVersion": "1.0.0",
+  "description": "高精度中英文OCR技能 v2.1 - 多引擎集成 + 专项预处理 + LLM纠错三层架构。 支持PDF和图片输入，大幅提升印刷体、手写体和数学公式识别准确度。 引擎：RapidOCR + EasyOCR + TrOCR(手写SOTA) + Pix2Text(公式LaTeX) + PP-OCRv5 + 第三方OCR(MCP) + Vision LLM纠错。"
+}
